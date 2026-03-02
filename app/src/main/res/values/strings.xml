@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CalculadoraCombustível</string>
+    <string name="titulo">Etanol ou Gasolina?</string>
+    <string name="hint_alcool">Preço do Álcool (ex: 3.89)</string>
+    <string name="hint_gasolina">Preço da Gasolina (ex: 5.79)</string>
+    <string name="btn_calcular">CALCULAR</string>
+    <string name="resultado_padrao">Resultado aparecerá aqui</string>
+    <string name="erro_vazio">Preencha todos os campos</string>
+    <string name="erro_zero">Preços devem ser maiores que zero</string>
+    <string name="resultado_etanol">Etanol é mais vantajoso!</string>
+    <string name="resultado_gasolina">Gasolina é mais vantajoso!</string>
+</resources>
